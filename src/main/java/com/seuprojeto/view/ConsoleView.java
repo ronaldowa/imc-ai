@@ -10,12 +10,12 @@ public class ConsoleView {
     private Scanner scanner = new Scanner(System.in);
 
     public double lerPeso() {
-        System.out.print("Peso: ");
+        System.out.print("Informe o peso: ");
         return Double.parseDouble(scanner.nextLine());
     }
 
     public double lerAltura() {
-        System.out.print("Altura: ");
+        System.out.print("Informe a altura: ");
         return Double.parseDouble(scanner.nextLine());
     }
 
